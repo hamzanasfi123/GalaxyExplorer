@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/galaxyListFragment">
+
+    <fragment
+        android:id="@+id/galaxyListFragment"
+        android:name="com.example.galaxyexplorer.ui.list.GalaxyListFragment"
+        android:label="Galaxies"
+        tools:layout="@layout/fragment_galaxy_list">
+        <action
+            android:id="@+id/action_list_to_detail"
+            app:destination="@id/galaxyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/galaxyDetailFragment"
+        android:name="com.example.galaxyexplorer.ui.detail.GalaxyDetailFragment"
+        android:label="Galaxy"
+        tools:layout="@layout/fragment_galaxy_detail">
+        <argument
+            android:name="galaxyId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>
